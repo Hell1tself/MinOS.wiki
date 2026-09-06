@@ -52,13 +52,6 @@ MinOS создавалась как:
 
 ## 🚀 Установка и запуск
 
-### Из исходников:
-```bash
-git clone https://github.com/Hell1tself/MinOS.git
-cd MinOS
-python MinOS.py
-```
-
 ### Как `.exe` (релиз):
 1. Скачай `MinOS.exe` из раздела Releases (https://github.com//MinOS/releases)
 2. Запусти файл — установка не требуется
